@@ -1,2 +1,3 @@
 # rvvz-criminality
-Sharing is caring
+My Metamorphorsis begins
+Repository will be updated at 01.01.2027
